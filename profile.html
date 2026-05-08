@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Bright Future School</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="profile-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400" alt="Student Photo">
+
+            <h2 id="profileName">Amina Rahimi</h2>
+
+            <p><strong>Age:</strong> 18</p>
+            <p><strong>Grade:</strong> 12</p>
+            <p><strong>Status:</strong> <span id="studentStatus">Active</span></p>
+        </section>
+
+        <section class="card">
+            <h2>Contact Information</h2>
+
+            <div class="button-group">
+                <button id="showEmail">Show Email</button>
+                <button id="showPhone">Show Phone</button>
+                <button id="hideInfo">Hide Contact Info</button>
+            </div>
+
+            <div id="contactInfo" class="contact-box">
+                Contact information hidden.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Update Student Status</h2>
+
+            <input type="text" id="statusInput" placeholder="Enter new status">
+
+            <button id="updateStatusBtn">Update Status</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Bright Future School</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Available Courses</h1>
+        <p>Explore our exciting academic programs.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="filter-buttons">
+            <button class="filter-btn" data-grade="all">All</button>
+            <button class="filter-btn" data-grade="10">Grade 10</button>
+            <button class="filter-btn" data-grade="11">Grade 11</button>
+        </div>
+
+        <div id="coursesContainer" class="courses-grid"></div>
+
+        <section class="card">
+            <h2>Course Details</h2>
+            <div id="courseDetails">
+                Click a course button to view details.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Add New Course</h2>
+
+            <form id="courseForm">
+                <input type="text" id="courseName" placeholder="Course Name">
+
+                <input type="text" id="courseInstructor" placeholder="Instructor Name">
+
+                <input type="text" id="courseGrade" placeholder="Grade Level">
+
+                <input type="text" id="courseDescription" placeholder="Description">
+
+                <input type="text" id="courseImage" placeholder="Image URL">
+
+                <button type="submit">Add Course</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
